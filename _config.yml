@@ -2,3 +2,6 @@ title: Ahoy!
 markdown: kramdown
 kramdown:
   input: GFM
+exclude:
+  - build.py
+  - README.md

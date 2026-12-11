@@ -206,9 +206,7 @@ effective date above changes with it.
 
 ## Contact
 
-Questions about this policy: open an issue at
+Questions about this policy: write to <ahoyahoydev@gmail.com>, or open an issue at
 <https://github.com/MIUNOo/ahoy/issues>. Issues are public, so do not include
-personal information. Security problems should be reported privately as
+personal information there. Security problems should be reported privately as
 described in [SECURITY.md](https://github.com/MIUNOo/ahoy/blob/master/SECURITY.md).
-
-A contact email address will be listed here before the public release.
